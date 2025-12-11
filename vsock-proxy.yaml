@@ -1,0 +1,6 @@
+# Vsock-proxy allowlist configuration
+# Only these destinations are allowed from the enclave
+
+allowlist:
+  - address: news.ycombinator.com
+    port: 443

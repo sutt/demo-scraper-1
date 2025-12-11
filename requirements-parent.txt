@@ -1,0 +1,6 @@
+# Requirements for parent instance (attestation verification)
+# Install with: pip install -r requirements-parent.txt
+
+cbor2>=5.4.0
+pyOpenSSL>=23.0.0
+cryptography>=41.0.0
