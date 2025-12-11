@@ -30,7 +30,7 @@ def parse_stories(html):
 
 def parse_single_story(story_row):
     """
-    Parse a single story row and its subtext row.
+    parse a single story row and its subtext row.
     Returns dict with title, link, points, comments or None if parsing fails.
     """
     story = {}
