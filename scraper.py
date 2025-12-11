@@ -39,7 +39,8 @@ def parse_single_story(story_row):
     story_id = story_row.get('id')
 
     # Find the title link
-    titleline = story_row.find('span', class_='titleline')
+    # titleline = story_row.find('span', class_='titleline')
+    timeline = None
     if not titleline:
         return None
 
